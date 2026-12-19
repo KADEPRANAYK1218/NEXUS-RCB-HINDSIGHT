@@ -1,0 +1,13 @@
+node_modules/
+build/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+supportmemory.db*
+uploads/
+*.zip
+.aistudio/
+__pycache__/
+*.pyc
