@@ -1,0 +1,7 @@
+openai
+hindsight-client
+python-dotenv
+fastapi
+uvicorn[standard]
+httpx
+python-multipart
