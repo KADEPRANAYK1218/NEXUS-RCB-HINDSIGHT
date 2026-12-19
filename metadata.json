@@ -1,0 +1,6 @@
+{
+  "name": "SupportMemory",
+  "description": "AI Customer Support Workspace with Persistent Hindsight Memory and Voice Assistance",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
